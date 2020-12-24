@@ -1,6 +1,6 @@
 Coins integration in progress:
 
-Celo
+Celo <br />
 Near
 Hedera Hashgraph
 NervosNetwork
