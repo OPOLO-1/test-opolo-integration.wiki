@@ -1,9 +1,9 @@
 Coins integration in progress:
 
 Celo <br />
-Near
-Hedera Hashgraph
-NervosNetwork
-Bytom
-Avalanche
+Near <br />
+Hedera Hashgraph <br />
+NervosNetwork <br />
+Bytom <br />
+Avalanche <br />
 [Helium](https://github.com/helium/helium-js)
